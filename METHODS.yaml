@@ -1,0 +1,16 @@
+question: If the four MaleCNS INXXX149 cells (Gautham core 4) are clamped as a CsChrimson pulse, how much one- and two-synapse weight lands on AbNT effectors versus local AG interneurons, and does a toy LIF cross an invented ejaculation threshold?
+falsifier: named abgCrz locked, or the toy LIF treated as climax
+object: connectome measurement
+status: Closed
+system: four INXXX149 candidates; MaleCNS v1.0 significant-only table
+data_version: MaleCNS v1.0; hop-1/hop-2 synapse counts
+neuron_table: body IDs in README working set
+dynamics: toy LIF on top 20 hop-1 partners; 100 Hz clamp; 3 s; 40 Hz bar is invented
+rng: extract lock in logs/
+n_seeds: 1
+n_meaning: 1 extract
+locked_metric: 7776 / 24234 hop-1 synapses onto AbNT effectors; science_lock ae02643
+pre_specified: false
+science_lock: ae02643
+parent_sha: ""
+reduction: candidate identity; climax not simulated; 5-HT accessory-gland step missing

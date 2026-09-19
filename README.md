@@ -210,6 +210,20 @@ Optional rebuild from Janelia feathers (pandas, pyarrow):
 .venv/bin/python -m fly_climax lif
 ```
 
+## Methods card
+
+Copied from `METHODS.yaml`.
+
+| Field | Value |
+|-------|-------|
+| Object | connectome measurement |
+| Status | Closed |
+| Falsifier | named abgCrz locked, or the toy LIF treated as climax |
+| n / seeds | 1 extract |
+| Science lock | `ae02643` |
+| Pre-specified | false |
+
+
 ## Files
 
 | path | role |
@@ -223,6 +237,8 @@ Optional rebuild from Janelia feathers (pandas, pyarrow):
 | `logs/unlabeled_abnt.json` | 13 unlabeled AbNT plus EN00B010 Maggio/Chaverra map |
 | `src/fly_climax/lif_toy.py` | LIF |
 | `data-provenance/malecns_v1/source.lock.json` | GCS sha256 |
+| `METHODS.yaml` | Methods card |
+| `CITATION.cff` | Citation file; DOI empty until a deposit exists |
 | `AGENTS.md` | claim bans, no GraphForge |
 | `THIRD_PARTY.md` | MaleCNS CC BY 4.0 |
 
