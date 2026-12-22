@@ -1,6 +1,6 @@
 # Agent notes: fly_climax
 
-MIT for original code. MaleCNS data remains CC BY 4.0. No GraphForge pin in this slice. Claim-ban and no-network rules live as tests.
+MITNC-1.0 for original code. MaleCNS data remains CC BY 4.0. No GraphForge pin in this slice. Claim-ban and no-network rules live as tests.
 
 Working set is FOUR `INXXX149` bodyIds 800571, 800986, 802096, 904047. Sensitivity 801013, 800166 is not in the drive sum. Cell ID is closed. Do not search CRZ01 or CRZ02; those are brain cells.
 
